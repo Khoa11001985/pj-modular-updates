@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-11T08:35:21.712Z",
+  "generatedAt": "2026-12-28T07:22:14.201Z",
   "designSystem": "0.5.1",
   "items": [
     {
@@ -9,8 +9,8 @@
       "category": "launcher",
       "extensionId": "pfmahdjfoanniicgkffgondnimfmjegn",
       "file": "launcher-1.3.1.zip",
-      "size": 58092,
-      "sha256": "b086eeb33a1cf85d72ba0bc0e9a8ae5bc2959dcf0dad4bfb2b4ae1c3208029d9",
+      "size": 58091,
+      "sha256": "2f9682b8280f2cca990a03f28ef5159bee5fafaa65fd618b087532652a27ee6a",
       "download": "https://drive.google.com/drive/folders/1aNlhl-TGhf3DVEOYx7fcJMfaoZ8b_l3J"
     },
     {
@@ -21,7 +21,7 @@
       "extensionId": "akhdlpnepdfmnkahecgklbgihimkkell",
       "file": "booking-1.4.4.zip",
       "size": 74061,
-      "sha256": "4281aaf6d83ba21839818c13db985c87d9bbce110c7fd99c988a58636af347f4",
+      "sha256": "1bcc02a74ae622885d15b99b72e00f3adcb912263c58ac37f570d14403f51da2",
       "download": "https://drive.google.com/drive/folders/1aNlhl-TGhf3DVEOYx7fcJMfaoZ8b_l3J"
     },
     {
@@ -32,18 +32,18 @@
       "extensionId": "jnbpdlpajponljefphlpicbaeklnbnag",
       "file": "snm-booking-2.23.3.zip",
       "size": 140060,
-      "sha256": "7e917e644307eb8e256ddbe6ae6b37a6fc44573bfb99174f737e13d63a2209d4",
+      "sha256": "02e604dc218b93476c490b718ac1cf1e132bffe9a269ea2c9815ba60bae4fa1e",
       "download": "https://drive.google.com/drive/folders/1aNlhl-TGhf3DVEOYx7fcJMfaoZ8b_l3J"
     },
     {
       "id": "ota-rate",
       "name": "OTA Rate",
-      "version": "1.3.2",
+      "version": "1.3.4",
       "category": "ota",
       "extensionId": "lkeoodfbphljlhipblpoffjiagkanphc",
-      "file": "ota-rate-1.3.2.zip",
-      "size": 526896,
-      "sha256": "aa43f2b26110134a4d4d528f233d6b5be1ecc228fbe3ce51bf2995c8d1fbb48f",
+      "file": "ota-rate-1.3.4.zip",
+      "size": 529983,
+      "sha256": "d3d9600ec2b85b88a2b6b92c0392cbf87f9417e2a9b76ba0e95ad4e0d326fe8c",
       "download": "https://drive.google.com/drive/folders/1aNlhl-TGhf3DVEOYx7fcJMfaoZ8b_l3J"
     },
     {
@@ -54,7 +54,7 @@
       "extensionId": "ndbcgoiojinnfhpdmkbadhdjmiklmkbp",
       "file": "otas-tracker-1.3.0.zip",
       "size": 191536,
-      "sha256": "3f296b48905f07a2c1bf375deba87a43c8101000dfcc541da9d0a6980adee9bb",
+      "sha256": "765a463436a69340d5d5133dadc0a4b0ce9fbd2ad35ced3aadde53d79f6c6ad8",
       "download": "https://drive.google.com/drive/folders/1aNlhl-TGhf3DVEOYx7fcJMfaoZ8b_l3J"
     },
     {
@@ -65,7 +65,7 @@
       "extensionId": "hajhoehjanoiocncgldmajofehjnheeg",
       "file": "colinker-1.1.2.zip",
       "size": 72540,
-      "sha256": "8ce16e2adc245c84a1fc26cb4bddac6d50a7b30970b4d4138ce636bd12a81fcb",
+      "sha256": "08d44116ce5a1767c4d2beae2d8e34c2dbfb7aa6297a6a619964a2b7b853a864",
       "download": "https://drive.google.com/drive/folders/1aNlhl-TGhf3DVEOYx7fcJMfaoZ8b_l3J"
     },
     {
@@ -76,18 +76,18 @@
       "extensionId": "bjfandbneheghchnciidlmjehmncadgi",
       "file": "dida-rate-1.1.3.zip",
       "size": 499666,
-      "sha256": "6bf6b1d6ed61bd44fd0bbf6c6c88894a7c259e88985498dd193cae468f01c5d2",
+      "sha256": "9402b1acc7c5a1f42c0afd2fb71adc688eead20474409e20028d78bd0150579f",
       "download": "https://drive.google.com/drive/folders/1aNlhl-TGhf3DVEOYx7fcJMfaoZ8b_l3J"
     },
     {
       "id": "snm-hotel-setup",
       "name": "SNM Hotel Setup",
-      "version": "1.57.2",
+      "version": "1.83.0",
       "category": "supplier",
       "extensionId": "kkmjokpimikmkjnjgldinlijfpfhklad",
-      "file": "snm-hotel-setup-1.57.2.zip",
-      "size": 191684,
-      "sha256": "82da941db356d57f8474d2190e35a390800e22f539d5b93563981608a0258c53",
+      "file": "snm-hotel-setup-1.83.0.zip",
+      "size": 3868444,
+      "sha256": "cc6f7e20a3902617aad97c1f0fb954f4288b0cea3982bc064a210ac72f953677",
       "download": "https://drive.google.com/drive/folders/1aNlhl-TGhf3DVEOYx7fcJMfaoZ8b_l3J"
     },
     {
@@ -98,7 +98,7 @@
       "extensionId": "lmbnakelliobnjcpngajdnlnfmijbffk",
       "file": "room-sync-1.5.2.zip",
       "size": 685033,
-      "sha256": "007fe663e5bc08b6d2698344a95180b6462f3a3760c95aea24958b04c4976694",
+      "sha256": "1da7cbe0552b71b5c988f666e8b9a657084540b007d4918ece61d0cc2b5a3cc0",
       "download": "https://drive.google.com/drive/folders/1aNlhl-TGhf3DVEOYx7fcJMfaoZ8b_l3J"
     },
     {
@@ -109,7 +109,7 @@
       "extensionId": "janhpobfclelfahkdafnmnphoefpnjga",
       "file": "vbooking-tour-0.4.2.zip",
       "size": 84180,
-      "sha256": "b3ab7bf5be15766d609f4654100f0028a61fb54ef3330c4e57dd55e9fcec82b4",
+      "sha256": "969bbd1b6710913d0712868064077e0f513756750c7bc9c0dea63e6b78d9667d",
       "download": "https://drive.google.com/drive/folders/1aNlhl-TGhf3DVEOYx7fcJMfaoZ8b_l3J"
     },
     {
@@ -120,10 +120,10 @@
       "extensionId": "kljklhijgcdnapagjeddbbcbkmolcaoa",
       "file": "pj-website-setup-1.3.1.zip",
       "size": 1494060,
-      "sha256": "57fa68c8e6b4c54e9a7ecb46402824a6d9952fc2dcd5b73e19805aa615a923d7",
+      "sha256": "a55fa59b8f18ca7d1129fd743c686151600c9e561f8eee31f2c85e807032586b",
       "download": "https://drive.google.com/drive/folders/1aNlhl-TGhf3DVEOYx7fcJMfaoZ8b_l3J"
     }
   ],
-  "tag": "release-2026-11-11",
+  "tag": "release-2026-12-28",
   "releaseUrl": "https://drive.google.com/drive/folders/1aNlhl-TGhf3DVEOYx7fcJMfaoZ8b_l3J"
 }
